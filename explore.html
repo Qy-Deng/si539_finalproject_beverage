@@ -5,7 +5,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Explore | The Beverage Archive</title>
-    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/html5reset.css">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
@@ -23,8 +24,91 @@
     </header>
 
     <main id="main">
-        <h1>Explore Beverages</h1>
+        <section class="explore-intro">
+            <p class="eyebrow">Fall 2026 Personal Beverage Collection</p>
+            <h1>Explore Beverages</h1>
+            <p>Explore the various drinks I've tried this semester here. You can browse drinks by category and view my personal reviews.</p>
+            <p>Note: This review represents only personal taste and perception, and does not reflect actual taste or market feedback and quality.</p>
+        </section>
 
+        <section class="filters">
+            <h2>Search &amp; Filter</h2>
+            <div class="search">
+                <label for="search">Search beverages</label>
+                <input type="text" id="search" placeholder="Search by beverage name...">
+            </div>
+            <fieldset class="category-filter">
+                <legend>Filter by Category</legend>
+
+                <div>
+                    <input type="checkbox" id="water" value="water">
+                    <label for="water">Water</label>
+                </div>
+
+                <div>
+                    <input type="checkbox" id="sparkling-water" value="sparkling-water">
+                    <label for="sparkling-water">Sparkling Water</label>
+                </div>
+
+                <div>
+                    <input type="checkbox" id="dairy" value="dairy">
+                    <label for="dairy">Dairy</label>
+                </div>
+
+                <div>
+                    <input type="checkbox" id="soft-drinks" value="soft-drinks">
+                    <label for="soft-drinks">Soft Drinks</label>
+                </div>
+
+                <div>
+                    <input type="checkbox" id="alcohol" value="alcohol">
+                    <label for="alcohol">Alcohol</label>
+                </div>
+
+                <p>Leave all categories unchecked to show all beverages.</p>
+            </fieldset>
+
+            <div class="sort">
+                <h3>Sort by Name</h3>
+                <button type="button" id="sort-az">A-Z</button>
+            </div>
+
+            <button type="button" id="reset">Reset Filters</button>
+        </section>
+
+        <section class="collection">
+            <h2>My Beverage Collection</h2>
+            <p id="result-count">3 beverages found</p>
+            <div class="beverage-grid">
+                <article>
+                    <img src="assets/fairlife_0_fat_milk.webp" alt="fairlife Fat Free Ultra-Filtered Milk in a blue bottle" width="311" height="807">
+                    <h3>fairlife Fat Free Milk</h3>
+                    <p>Category: Dairy</p>
+                    <p>Volume: </p>
+                    <p>Purchased at: </p>
+                    <p><strong>My Review:</strong> This is my favorite milk overall. Because I am lactose intolerant, I need lactose-free milk, and fairlife meets that need. The only downside is that it is often out of stock at the store where I shop.</p>
+                </article>
+
+                <article>
+                    <img src="assets/icemountain500ml.jpeg" alt="Ice Mountain 500 ml spring water bottle" width="828" height="828">
+                    <h3>Ice Mountain Spring Water</h3>
+                    <p>Category: Water</p>
+                    <p>Volume: 500 mL</p>
+                    <p>Purchased at: Various grocery stores</p>
+                    <p><strong>My Review:</strong> This is the bottled water I drink almost every day. It is cheap, convenient, and has no odor. My only concern is microplastics, but it is still my go-to choice.</p>
+                </article>
+
+                <article>
+                    <img src="assets/icewine.jpg" alt="Levesque Reserve Vidal Icewine bottle" width="768" height="1024">
+                    <h3>Levesque Reserve Vidal Icewine</h3>
+                    <p>Category: Alcohol</p>
+                    <p>Volume: </p>
+                    <p>Purchased at: Trader Joe's</p>
+                    <p><strong>My Review:</strong> A friend told me about this icewine. It is supposed to be a popular seasonal release that sells out quickly whenever it is restocked, so I was lucky to find it at Trader Joe's. It tasted sweet and refreshing, and overall it was quite good.</p>
+                </article>
+            </div>
+            <p id="empty-message"></p>
+        </section>
     </main>
 
     <footer>
