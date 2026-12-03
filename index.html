@@ -5,6 +5,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Home | The Beverage Archive</title>
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
@@ -17,15 +19,101 @@
             <ul>
                 <li><a href="index.html" aria-current="page">Home</a></li>
                 <li><a href="explore.html">Explore</a></li>
-                <li><a href="compare.html">Compare</a></li>
                 <li><a href="about.html">About</a></li>
             </ul>
         </nav>
     </header>
 
-    <main id="main">
-        <h1>A Semester of Drinks</h1>
 
+
+    <main id="main">
+        <section class="intro">
+            <div class="intro-text">
+                <p class="eyebrow">Fall 2026 Personal Beverage Collection</p>
+                <h1>A Semester of Drinks</h1>
+                <p>Since the beginning of the Fall 2026 semester, I have tried a variety of beverages, from everyday bottled water and milk to sparkling drinks and icewine. This website is my personal archive of these drinks. I want to share my experiences and opinions about different products.</p>
+                <a href="explore.html">Explore My Collection</a>
+            </div>
+
+            <img src="assets/multi_water.jpeg" alt="My beverage collection, including bottled water, sparkling water, eggnog, and milk.">
+        </section>
+
+
+        <section class="stats">
+            <h2>My Collection at a Glance</h2>
+            <ul>
+                <li>
+                    <p id="beverage-count">20</p>
+                    <p>Beverages Tried</p>
+                </li>
+
+                <li>
+                    <p id="category-count">5</p>
+                    <p>Categories</p>
+                </li>
+
+                <li>
+                    <p id="average-rating">Not yet rated</p>
+                    <p>Average Rating</p>
+                </li>
+            </ul>
+        </section>
+
+        <section class="story">
+            <h2>Why I Built This Website</h2>
+            <p>Drinking water is part of my everyday life. Throughout this semester, I have also tried many different beverages from grocery stores.</p>
+            <p>One thing I found interesting is that even beverages in the same category can be very different. I wanted to keep a record of these experiences and see which products I would actually purchase again.</p>
+        </section>
+
+
+        <section class="picks">
+            <h2>My Picks</h2>
+            <p>Here are three beverages that stood out to me this semester.</p>
+
+            <div class="pick-grid">
+                <article>
+                    <img src="assets/icewine.jpg" alt="Levesque Reserve Vidal Icewine bottle">
+                    <p class="pick-label">Biggest Surprise</p>
+                    <h3>Levesque Reserve Vidal Icewine</h3>
+                    <p>Category: Alcohol</p>
+                    <p>Rating: Not yet rated</p>
+                    <p>One of the most memorable beverages I tried this semester.</p>
+                </article>
+
+                <article>
+                    <img src="assets/ice_mountain_500ml.webp" alt="Ice Mountain 500 ml spring water bottle">
+                    <p class="pick-label">My Everyday Choice</p>
+                    <h3>Ice Mountain Spring Water</h3>
+                    <p>Category: Water</p>
+                    <p>Rating: Not yet rated</p>
+                    <p>This is the bottled water I drink most often in my everyday life.</p>
+                </article>
+
+                <article>
+                    <img src="assets/fairlife_0_fat_milk.webp" alt="fairlife Fat Free Ultra-Filtered Milk in a blue bottle">
+                    <p class="pick-label">My Favorite Milk</p>
+                    <h3>fairlife Fat Free Milk</h3>
+                    <p>Category: Dairy</p>
+                    <p>Rating: Not yet rated</p>
+                    <p>This is one of the beverages I drink regularly throughout the semester.</p>
+                </article>
+            </div>
+
+            <a href="explore.html">See All Beverages</a>
+        </section>
+
+        <section class="categories">
+            <h2>Browse by Category</h2>
+            <p>Explore my beverage collection by category.</p>
+
+            <ul>
+                <li><a href="explore.html?category=water">Water</a></li>
+                <li><a href="explore.html?category=sparkling-water">Sparkling Water</a></li>
+                <li><a href="explore.html?category=dairy">Dairy</a></li>
+                <li><a href="explore.html?category=soft-drinks">Soft Drinks</a></li>
+                <li><a href="explore.html?category=alcohol">Alcohol</a></li>
+            </ul>
+        </section>
     </main>
 
     <footer>
