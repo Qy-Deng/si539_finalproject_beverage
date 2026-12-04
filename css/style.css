@@ -122,7 +122,8 @@ h3 {
 
 a:focus-visible,
 button:focus-visible,
-input:focus-visible {
+input:focus-visible,
+video:focus-visible {
     outline: 3px solid #1D2B33;
     outline-offset: 3px;
 }
@@ -222,4 +223,62 @@ footer a {
 
 footer a:hover {
     color: #FFFFFF;
+}
+
+
+.button-link {
+    display: inline-block;
+    background-color: #0B5C6B;
+    color: #FFFFFF;
+    padding: 10px 16px;
+    min-height: 44px;
+    border-radius: 8px;
+    font-weight: bold;
+    text-decoration: none;
+    text-align: center;
+}
+
+.button-link:hover {
+    background-color: #083F4A;
+    color: #FFFFFF;
+}
+
+button {
+    font-weight: bold;
+    background-color: #0B5C6B;
+    color: #FFFFFF;
+    border: 1px solid #0B5C6B;
+    border-radius: 8px;
+    padding: 10px 16px;
+    min-height: 44px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #083F4A;
+    border-color: #083F4A;
+}
+
+.pick-grid article,
+.beverage-grid article {
+    background-color: #FFFFFF;
+    border: 1px solid #C9DCE0;
+    border-top: 6px solid #0B5C6B;
+    border-radius: 12px;
+    padding: 16px;
+}
+
+.pick-grid article p:last-child,
+.beverage-grid article p:last-child {
+    margin-bottom: 0;
+}
+
+.pick-grid img,
+.beverage-grid img {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: contain;
+    background-color: #DDF1F3;
+    border-radius: 8px;
+    margin-bottom: 16px;
 }
