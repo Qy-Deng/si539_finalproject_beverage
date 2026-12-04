@@ -37,6 +37,7 @@
                 <label for="search">Search beverages</label>
                 <input type="text" id="search" placeholder="Search by beverage name...">
             </div>
+
             <fieldset class="category-filter">
                 <legend>Filter by Category</legend>
 
@@ -48,6 +49,16 @@
                 <div>
                     <input type="checkbox" id="sparkling-water" value="sparkling-water">
                     <label for="sparkling-water">Sparkling Water</label>
+                </div>
+
+                <div>
+                    <input type="checkbox" id="juice" value="juice">
+                    <label for="juice">Juice</label>
+                </div>
+
+                <div>
+                    <input type="checkbox" id="coffee-tea" value="coffee-tea">
+                    <label for="coffee-tea">Coffee &amp; Tea</label>
                 </div>
 
                 <div>
@@ -78,34 +89,182 @@
 
         <section class="collection">
             <h2>My Beverage Collection</h2>
-            <p id="result-count">3 beverages found</p>
+            <p id="result-count">19 beverages found</p>
+
             <div class="beverage-grid">
-                <article>
-                    <img src="assets/fairlife_0_fat_milk.webp" alt="fairlife Fat Free Ultra-Filtered Milk in a blue bottle" width="311" height="807">
-                    <h3>fairlife Fat Free Milk</h3>
-                    <p>Category: Dairy</p>
-                    <p>Volume: </p>
-                    <p>Purchased at: </p>
-                    <p><strong>My Review:</strong> This is my favorite milk overall. Because I am lactose intolerant, I need lactose-free milk, and fairlife meets that need. The only downside is that it is often out of stock at the store where I shop.</p>
+
+                <article class="soft-drinks">
+                    <img src="assets/celsiuspeachvibe.jpeg" alt="Can of Celsius Peach Vibe in a shopping cart" >
+                    <h3>Celsius Sparkling Peach Vibe</h3>
+                    <p>Category: Soft Drinks</p>
+                    <p>Volume: 355 mL</p>
+                    <p>Purchased at: Kroger</p>
+                    <p><strong>My Review: Among all sparkling waters, Celsius Sparkling Peach Vibe is my absolute favorite. It’s refreshing, and I’m told it contains no sugar and zero calories.</strong> </p>
                 </article>
 
-                <article>
-                    <img src="assets/icemountain500ml.jpeg" alt="Ice Mountain 500 ml spring water bottle" width="828" height="828">
+                <article class="sparkling-water">
+                    <img src="assets/chiforestwatermelonsparklingwater.jpeg" alt="Can of watermelon sparkling water on my kitchen counter" >
+                    <h3>Chi Forest Sparkling Watermelon</h3>
+                    <p>Category: Sparkling Water</p>
+                    <p>Volume: 330 mL</p>
+                    <p>Purchased at: Online Grocery Store(Weee)</p>
+                    <p><strong>My Review: This is a drink I like to drink in my hometown; it's also sugar-free and guilt-free.</strong> </p>
+                </article>
+
+                <article class="dairy">
+                    <img src="assets/chobaniproteinstrawberry.jpeg" alt="Blue bottle of Chobani strawberry protein drink on a store shelf" >
+                    <h3>Chobani 30g Protein Strawberries &amp; Cream</h3>
+                    <p>Category: Dairy</p>
+                    <p>Volume: 250 mL</p>
+                    <p>Purchased at: Target</p>
+                    <p><strong>My Review:To be honest, although it contains protein, it doesn't actually taste good. It's like a protein drink with added strawberry flavoring.</strong> </p>
+                </article>
+
+
+                <article class="water">
+                    <img src="assets/corewater.jpeg" alt="Bottle of Core water on a store shelf" >
+                    <h3>Core Hydration Water</h3>
+                    <p>Category: Water</p>
+                    <p>Volume: 500 mL</p>
+                    <p>Purchased at: Orange Market</p>
+                    <p><strong>My Review: It's just water. Sometimes I'd buy it for its appearance. Nothing memorable about it.</strong> </p>
+                </article>
+
+                <article class="soft-drinks">
+                    <img src="assets/dietcoke.jpeg" alt="Rows of Diet Coke bottles displayed on store shelves" >
+                    <h3>Diet Coke</h3>
+                    <p>Category: Soft Drinks</p>
+                    <p>Volume: 350 mL</p>
+                    <p>Purchased at: Everywhere</p>
+                    <p><strong>My Review: This is the soft drink I've had the most this semester, it is sugar-free and guilt-free. I'm a little worried about the artificial sweeteners used, but it tastes so good!</strong> </p>
+                </article>
+
+                <article class="soft-drinks">
+                    <img src="assets/drpepper.jpeg" alt="Dr Pepper bottles with red labels on a store shelf" >
+                    <h3>Dr Pepper</h3>
+                    <p>Category: Soft Drinks</p>
+                    <p>Volume: 1.25 L</p>
+                    <p>Purchased at: </p>
+                    <p><strong>My Review: At first, I couldn't accept it, but I've come to like it more and more. It's starting to replace dietcoke for me.</strong> </p>
+                </article>
+
+                <article class="water">
+                    <img src="assets/evian.jpeg" alt="Bottle of Evian water on my kitchen counter" >
+                    <h3>Evian Natural Spring Water</h3>
+                    <p>Category: Water</p>
+                    <p>Volume: 1 L</p>
+                    <p>Purchased at: Whole Foods</p>
+                    <p><strong>My Review: I often buy this bottled water, but I honestly can't taste any difference between it and other waters. I think it's a rip-off, but I keep buying it anyway.</strong> </p>
+                </article>
+
+                <article class="dairy">
+                    <img src="assets/fairlifefatfreemilk.jpeg" alt="Light blue bottles of fairlife fat free milk on a store shelf" >
+                    <h3>fairlife Fat Free Milk</h3>
+                    <p>Category: Dairy</p>
+                    <p>Volume: 1.5 L (52 fl oz)</p>
+                    <p>Purchased at: Target</p>
+                    <p><strong>My Review:</strong> This is my favorite milk overall. Because I am lactose intolerant, I need lactose-free milk, and fairlife meets that need. The only downside is that it is often out of stock at the store where I shop.</strong> </p>
+                </article>
+
+                <article class="water">
+                    <img src="assets/icemountain500ml.jpeg" alt="Clear plastic bottle of Ice Mountain water on my kitchen counter" >
                     <h3>Ice Mountain Spring Water</h3>
                     <p>Category: Water</p>
                     <p>Volume: 500 mL</p>
-                    <p>Purchased at: Various grocery stores</p>
+                    <p>Purchased at: Everywhere</p>
                     <p><strong>My Review:</strong> This is the bottled water I drink almost every day. It is cheap, convenient, and has no odor. My only concern is microplastics, but it is still my go-to choice.</p>
                 </article>
 
-                <article>
-                    <img src="assets/icewine.jpg" alt="Levesque Reserve Vidal Icewine bottle" width="768" height="1024">
+                <article class="alcohol">
+                    <img src="assets/icewine.jpg" alt="Levesque icewine bottle with a gold-colored label" >
                     <h3>Levesque Reserve Vidal Icewine</h3>
                     <p>Category: Alcohol</p>
-                    <p>Volume: </p>
+                    <p>Volume: Unknown</p>
                     <p>Purchased at: Trader Joe's</p>
                     <p><strong>My Review:</strong> A friend told me about this icewine. It is supposed to be a popular seasonal release that sells out quickly whenever it is restocked, so I was lucky to find it at Trader Joe's. It tasted sweet and refreshing, and overall it was quite good.</p>
                 </article>
+
+                <article class="dairy">
+                    <img src="assets/organicvalley0fat.jpeg" alt="Green carton of Organic Valley Protein Plus milk on my kitchen counter" >
+                    <h3>Organic Valley Protein Plus Fat Free Milk</h3>
+                    <p>Category: Dairy</p>
+                    <p>Volume: 1.42 L</p>
+                    <p>Purchased at: </p>
+                    <p><strong>My Review: I initially wanted to find a milk alternative to Fairlife, and then I found this one. It's basically the same as Fairlife in terms of calories and other standards, and the taste is just as good.</strong> </p>
+                </article>
+
+                <article class="coffee-tea">
+                    <img src="assets/pureleafunsweetenedtea.jpeg" alt="Bottle of Pure Leaf unsweetened tea on a store shelf" >
+                    <h3>Pure Leaf Unsweetened Tea</h3>
+                    <p>Category: Coffee &amp; Tea</p>
+                    <p>Volume: 547 mL</p>
+                    <p>Purchased at: School Vending Machine</p>
+                    <p><strong>My Review: Never buy it again.</strong> </p>
+                </article>
+
+                <article class="water">
+                    <img src="assets/saratogastillwater.jpeg" alt="Blue glass bottle of Saratoga water on a store shelf" >
+                    <h3>Saratoga Still Spring Water</h3>
+                    <p>Category: Water</p>
+                    <p>Volume: 355 mL</p>
+                    <p>Purchased at: </p>
+                    <p><strong>My Review: It became popular for a while after being promoted by a fitness influencer, so I bought a bottle to try it out. It turns out it's really only for washing your face, not for drinking.</strong> </p>
+                </article>
+
+                <article class="coffee-tea">
+                    <img src="assets/starbucksnitrocoldbrew.jpeg" alt="Can of Starbucks Nitro Cold Brew on a store shelf" >
+                    <h3>Starbucks Nitro Cold Brew</h3>
+                    <p>Category: Coffee &amp; Tea</p>
+                    <p>Volume: 284 mL</p>
+                    <p>Purchased at: School Vending Machine</p>
+                    <p><strong>My Review: Not Bad! Saved me for several times when doing homework.</strong> </p>
+                </article>
+
+                <article class="coffee-tea">
+                    <img src="assets/starbucksfrappuccinovanilla.jpeg" alt="Glass bottle of Starbucks Vanilla Frappuccino on a store shelf" >
+                    <h3>Starbucks Vanilla Frappuccino</h3>
+                    <p>Category: Coffee &amp; Tea</p>
+                    <p>Volume: 405 mL</p>
+                    <p>Purchased at: Kroger</p>
+                    <p><strong>My Review: I would recommend that you go to an actual Starbucks and order a freshly made coffee at the same price.</strong> </p>
+                </article>
+
+                <article class="water">
+                    <img src="assets/tradejoealkalinewater.jpeg" alt="Blue bottle of Trader Joe's alkaline water on my kitchen counter" >
+                    <h3>Trader Joe's Alkaline Water + Electrolytes</h3>
+                    <p>Category: Water</p>
+                    <p>Volume: 1.5 L</p>
+                    <p>Purchased at: Trader Joe's</p>
+                    <p><strong>My Review: It is said that water with a slightly higher pH is somewhat beneficial to the human body, but I haven’t noticed any such benefit myself.</strong> </p>
+                </article>
+
+                <article class="alcohol">
+                    <img src="assets/tradejoeggnogwine.jpeg" alt="Bottle of Trader Joe's Old Fashioned Egg Nog on my kitchen counter" >
+                    <h3>Trader Joe's Old Fashioned Egg Nog</h3>
+                    <p>Category: Alcohol</p>
+                    <p>Volume: Unknown</p>
+                    <p>Purchased at: Trader Joe's</p>
+                    <p><strong>My Review: This is my first time having eggnog. It’s even sweeter than I imagined, and it’s very easy to get a bit tipsy from it.</strong> </p>
+                </article>
+
+                <article class="juice">
+                    <img src="assets/v8original.jpeg" alt="Green multipack of V8 Original vegetable juice on a store shelf">
+                    <h3>V8 Original Vegetable Juice</h3>
+                    <p>Category: Juice</p>
+                    <p>Volume: Unknown</p>
+                    <p>Purchased at: Walmart</p>
+                    <p><strong>My Review:</strong> </p>
+                </article>
+
+                <article class="juice">
+                    <img src="assets/vitacocococonutwater.jpeg" alt="Cartons of Vita Coco coconut water on a store shelf" >
+                    <h3>Vita Coco Coconut Water</h3>
+                    <p>Category: Juice</p>
+                    <p>Volume: 500 mL (16.9 fl oz)</p>
+                    <p>Purchased at: </p>
+                    <p><strong>My Review:</strong> </p>
+                </article>
+
             </div>
             <p id="empty-message"></p>
         </section>
