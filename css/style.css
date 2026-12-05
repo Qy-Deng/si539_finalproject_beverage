@@ -9,6 +9,8 @@
     box-sizing: border-box;
 }
 
+/* Doing mobile- first */
+
 body {
     font-family: Arial, Helvetica, sans-serif;
     font-size: 16px;
@@ -71,9 +73,16 @@ a:hover {
 
 h1,
 h2,
-h3 {
+h3,
+.brand,
+footer p:first-child {
     font-family: Georgia, "Times New Roman", serif;
     font-weight: bold;
+}
+
+h1,
+h2,
+h3 {
     line-height: 1.25;
     color: #0A3540;
 }
@@ -101,7 +110,6 @@ h3 {
     margin-bottom: 12px;
 }
 
-/* Skip Link */
 .skip-link {
     position: absolute;
     top: -100px;
@@ -145,9 +153,7 @@ header {
 }
 
 .brand {
-    font-family: Georgia, "Times New Roman", serif;
     font-size: 22px;
-    font-weight: bold;
     color: #FFFFFF;
     text-decoration: none;
     text-align: center;
@@ -206,10 +212,9 @@ footer {
 }
 
 footer p:first-child {
-    font-family: Georgia, "Times New Roman", serif;
     font-size: 20px;
-    font-weight: bold;
 }
+
 footer p:nth-child(2) {
     color: #DDF1F3;
 }
@@ -244,6 +249,7 @@ footer a:hover {
 }
 
 button {
+    font: inherit;
     font-weight: bold;
     background-color: #0B5C6B;
     color: #FFFFFF;
@@ -282,3 +288,456 @@ button:hover {
     border-radius: 8px;
     margin-bottom: 16px;
 }
+
+
+
+.intro {
+    background: linear-gradient(#DDF1F3, #F5FAFB);
+    padding: 16px;
+    border-radius: 12px;
+}
+
+.intro img {
+    width: 100%;
+    border-radius: 12px;
+    margin-top: 24px;
+}
+
+.stats {
+    background-color: #0B5C6B;
+    color: #FFFFFF;
+    padding: 16px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.stats h2 {
+    color: #FFFFFF;
+}
+
+.stats ul {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    list-style-type: none;
+    padding: 0;
+}
+
+.stats p {
+    font-size: 14px;
+    margin-bottom: 0;
+    overflow-wrap: anywhere;
+}
+
+
+
+#beverage-count,
+#category-count,
+#featured-count {
+    font-size: 32px;
+    font-weight: bold;
+    color: #F4B942;
+    margin-bottom: 8px;
+}
+
+.story {
+    max-width: 720px;
+}
+
+.pick-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.pick-label {
+    display: inline-block;
+    background-color: #F4B942;
+    color: #1D2B33;
+    font-size: 13px;
+    font-weight: bold;
+    padding: 4px 12px;
+    border-radius: 20px;
+    margin-bottom: 8px;
+}
+
+.pick-grid article p:nth-child(4) {
+    font-size: 14px;
+    color: #4F5F68;
+}
+
+.pick-grid article p:last-child {
+    border-top: 1px dashed #C9DCE0;
+    padding-top: 12px;
+}
+
+.categories ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    list-style-type: none;
+    padding: 0;
+}
+
+.categories a {
+    display: inline-block;
+    border: 2px solid #0B5C6B;
+    border-radius: 24px;
+    padding: 8px 14px;
+    min-height: 44px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.categories a:hover {
+    background-color: #0B5C6B;
+    color: #FFFFFF;
+}
+
+.explore-intro p,
+.about-intro p {
+    max-width: 720px;
+}
+
+.filters {
+    background-color: #FFFFFF;
+    border: 1px solid #C9DCE0;
+    border-radius: 12px;
+    padding: 16px;
+}
+
+.search {
+    margin-bottom: 24px;
+}
+
+.search label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+#search {
+    width: 100%;
+    min-height: 44px;
+    padding: 10px 12px;
+    font: inherit;
+    color: #1D2B33;
+    background-color: #FFFFFF;
+    border: 1px solid #5E7380;
+    border-radius: 8px;
+}
+
+.category-filter {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    min-width: 0;
+    border: 1px solid #C9DCE0;
+    border-radius: 8px;
+    padding: 12px;
+    margin-bottom: 24px;
+}
+
+.category-filter legend {
+    font-weight: bold;
+    color: #0A3540;
+}
+
+.category-filter p {
+    grid-column: 1 / -1;
+    font-size: 14px;
+    color: #4F5F68;
+    margin-bottom: 8px;
+}
+
+.category-filter div {
+    display: grid;
+    grid-template-columns: 24px 1fr;
+    align-items: start;
+    gap: 8px;
+    padding: 8px;
+    background-color: #F5FAFB;
+    border-radius: 8px;
+}
+
+.category-filter input {
+    width: 20px;
+    height: 20px;
+    margin: 0;
+    accent-color: #0B5C6B;
+    cursor: pointer;
+}
+
+.category-filter label {
+    font-size: 14px;
+    cursor: pointer;
+    overflow-wrap: anywhere;
+}
+
+.category-filter div:has(input:checked) {
+    background-color: #FFF4D6;
+}
+
+
+.sort {
+    margin-bottom: 12px;
+}
+
+#sort-z-a {
+    width: 100%;
+}
+
+#reset {
+    width: 100%;
+    background-color: #FFFFFF;
+    color: #0B5C6B;
+}
+
+#reset:hover {
+    background-color: #0B5C6B;
+    color: #FFFFFF;
+    border-color: #0B5C6B;
+}
+
+.beverage-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+    gap: 16px;
+}
+
+.beverage-grid article p {
+    font-size: 14px;
+    color: #4F5F68;
+    margin-bottom: 8px;
+    overflow-wrap: anywhere;
+}
+
+.beverage-grid article p:last-child {
+    font-size: 16px;
+    color: #1D2B33;
+    border-top: 1px dashed #C9DCE0;
+    padding-top: 12px;
+    margin-top: 12px;
+}
+
+.beverage-grid .water {
+    border-top-color: #1F6FB2;
+}
+
+.beverage-grid .sparkling-water {
+    border-top-color: #0F8291;
+}
+
+.beverage-grid .juice {
+    border-top-color: #C25E00;
+}
+
+.beverage-grid .coffee-tea {
+    border-top-color: #7A4B2A;
+}
+
+.beverage-grid .dairy {
+    border-top-color: #5C6F82;
+}
+
+.beverage-grid .soft-drinks {
+    border-top-color: #C0392B;
+}
+
+.beverage-grid .alcohol {
+    border-top-color: #7B2D8E;
+}
+
+#result-count {
+    font-weight: bold;
+    color: #0B5C6B;
+}
+
+#empty-message {
+    font-weight: bold;
+    color: #0A3540;
+    margin-bottom: 0;
+}
+
+.water-video video {
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+    border-radius: 12px;
+}
+
+.water-video figure {
+    margin: 0 0 16px;
+}
+
+.water-video figcaption {
+    font-size: 14px;
+    color: #4F5F68;
+    text-align: center;
+    margin-top: 8px;
+}
+
+.video-controls {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+.video-style {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+.video-style button {
+    background-color: #FFFFFF;
+    color: #0B5C6B;
+}
+
+.video-style button:hover {
+    background-color: #0B5C6B;
+    color: #FFFFFF;
+    border-color: #0B5C6B;
+}
+
+.information-sources {
+    margin-bottom: 24px;
+}
+
+.category-method ul,
+.image-sources ul {
+    list-style-type: disc;
+    padding-left: 24px;
+}
+
+.reflection p {
+    max-width: 720px;
+}
+
+.reflection p:last-child {
+    font-size: 20px;
+    color: #0A3540;
+    border-left: 6px solid #F4B942;
+    padding-left: 16px;
+    margin-top: 24px;
+}
+
+.image-sources {
+    font-size: 14px;
+}
+
+/* Doing Tablet View, 768px and up */
+@media (min-width: 768px) {
+
+    main {
+        padding: 32px 24px;
+    }
+
+    h1 {
+        font-size: 40px;
+    }
+
+    h2 {
+        font-size: 28px;
+    }
+
+    h3 {
+        font-size: 20px;
+    }
+
+    header {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        padding: 16px 24px;
+    }
+
+    .brand {
+        font-size: 24px;
+        text-align: left;
+    }
+
+    nav ul {
+        gap: 16px;
+    }
+
+    .intro {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+        gap: 24px;
+        padding: 24px;
+    }
+
+    .intro img {
+        margin-top: 0;
+    }
+
+    .stats {
+        padding: 24px;
+    }
+
+    .pick-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 24px;
+    }
+
+    .filters {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 16px;
+        padding: 24px;
+    }
+
+    .filters h2,
+    .filters .search,
+    .category-filter {
+        grid-column: 1 / -1;
+        margin-bottom: 0;
+    }
+
+    .category-filter {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+    .sort {
+        margin-bottom: 0;
+    }
+
+    #reset {
+        align-self: end;
+    }
+
+    .beverage-grid {
+        gap: 24px;
+    }
+
+
+    /* About Page */
+
+    .video-controls {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .collection-method {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 24px;
+    }
+
+    .collection-method > h2,
+    .collection-method > p {
+        grid-column: 1 / -1;
+        margin-bottom: 0;
+    }
+
+    .information-sources {
+        margin-bottom: 0;
+    }
+
+}
+
+
+
