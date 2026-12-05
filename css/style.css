@@ -581,31 +581,6 @@ button:hover {
     margin-top: 8px;
 }
 
-.video-controls {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 8px;
-    margin-bottom: 12px;
-}
-
-.video-style {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 8px;
-    margin-bottom: 16px;
-}
-
-.video-style button {
-    background-color: #FFFFFF;
-    color: #0B5C6B;
-}
-
-.video-style button:hover {
-    background-color: #0B5C6B;
-    color: #FFFFFF;
-    border-color: #0B5C6B;
-}
-
 .information-sources {
     margin-bottom: 24px;
 }
@@ -722,9 +697,6 @@ button:hover {
         gap: 24px;
     }
 
-    .video-controls {
-        grid-template-columns: repeat(3, 1fr);
-    }
 
     .collection-method {
         display: grid;
@@ -744,7 +716,7 @@ button:hover {
 
 }
 
-/* Doing Desktop View, 1024px and up */
+/* Doing Desktop View */
 @media (min-width: 1024px) {
 
     main {
@@ -796,17 +768,10 @@ button:hover {
         grid-template-columns: 1fr;
     }
 
-    .video-controls {
-        grid-template-columns: repeat(6, 1fr);
-    }
 }
 
 .hidden {
     display: none;
-}
-
-.oldschool {
-    filter: grayscale(100%);
 }
 
 /* Reduced Motion */

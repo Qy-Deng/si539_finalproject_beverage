@@ -7,7 +7,6 @@
     <title>About | The Beverage Archive</title>
     <link rel="stylesheet" href="css/html5reset.css">
     <link rel="stylesheet" href="css/style.css">
-    <script src="js/video.js" defer></script>
 </head>
 
 <body>
@@ -40,29 +39,15 @@
             <p>This is a short video of a lake that I filmed some time ago. I put it here because it reminds me of the water we drink every day. We often focus more on the brand, packaging, and taste of bottled water, but rarely think about where this water originally came from.</p>
 
             <figure>
-                <video class="video"
-                    id="player1"
-                    preload="metadata"
-                    controls
-                    src="assets/mountainlake.mp4">
+                <video preload="metadata" controls src="assets/mountainlake.mp4">
                 </video>
 
-                <figcaption>A short video of a lake, recorded by myself.</figcaption>
+                <figcaption>
+                    A short silent video of a mountain lake, recorded by myself.
+                    The video shows a calm lake surrounded by mountains and forests.
+                    This video contains no audio.
+                </figcaption>
             </figure>
-
-            <div class="video-controls">
-                <button type="button" id="play">Play Video</button>
-                <button type="button" id="pause">Pause Video</button>
-                <button type="button" id="slower">Slow Down</button>
-                <button type="button" id="faster">Speed Up</button>
-                <button type="button" id="skip">Skip Ahead</button>
-                <button type="button" id="restart">Restart</button>
-            </div>
-
-            <div class="video-style">
-                <button type="button" id="vintage">Black &amp; White</button>
-                <button type="button" id="orig">Original</button>
-            </div>
         </section>
 
         <section class="collection-method">
@@ -104,7 +89,7 @@
             <h2>Image Sources</h2>
             <p>All photos and the video on this website were taken by me, except for the image listed below.</p>
             <ul>
-                <li>Levesque Reserve Vidal Icewine: label photo from <a href="https://www.cellartracker.com/wine.asp?iWine=5959295">CellarTracker</a>, uploaded by a community member.</li>
+                <li>Levesque Reserve Vidal Icewine: label photo from <a href="https://www.cellartracker.com/wine.asp?iWine=5959295">CellarTracker</a>.</li>
             </ul>
         </section>
     </main>
